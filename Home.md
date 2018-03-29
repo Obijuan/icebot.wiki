@@ -14,6 +14,12 @@
 
 ## Características (v0.1)
 
+* Dos **Servos de rotación contínua** SpringRC SM-S4303R
+* Ensamblaje **SIN tornillos**
+* Piezas **imprimibles en 3D**
+* Estructura minimalista
+* Diseñado con **FreeCAD 0.17**
+
 
 
 
