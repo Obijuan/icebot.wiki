@@ -2,6 +2,9 @@
 
 (*Icebot 0.1*)
 
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+
 ## Repositorio
 
 [Github repo](https://github.com/Obijuan/icebot)
