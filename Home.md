@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-0_1-01.jpg)
 
 ## Repositorio
 
