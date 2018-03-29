@@ -31,7 +31,7 @@
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-0_1-03.gif)
 
-* Sólo tiene **tres piezas diferentes**: Marco (Azul), para unir los servos, pasadores (Amarillo) para amarrar el marco a los servos y las ruedas (Naranjas) que se acoplan a la corona de 4 brazos del servo por presión
+* Sólo tiene **tres piezas diferentes**: **Marco** (Azul), para unir los servos, **pasadores** (Amarillo) para amarrar el marco a los servos y las **ruedas** (Naranjas) que se acoplan a la corona de 4 brazos del servo por **presión**
 
 ## Despiece
 
