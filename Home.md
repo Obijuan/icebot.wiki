@@ -8,7 +8,8 @@
 
 ## Contenido
 
-* [Introducción]()
+* [Introducción](https://github.com/Obijuan/icebot/wiki#introducci%C3%B3n)
+* []()
 
 ## Introducción
 
