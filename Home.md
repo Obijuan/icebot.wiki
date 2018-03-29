@@ -32,3 +32,5 @@
 
 * Sólo tiene **tres piezas diferentes**: Marco (Azul), para unir los servos, pasadores (Amarillo) para amarrar el marco a los servos y las ruedas (Naranjas) que se acoplan a la corona de 4 brazos del servo por presión
 
+## Despiece
+
