@@ -6,6 +6,10 @@
 
 [Github repo](https://github.com/Obijuan/icebot)
 
+## Contenido
+
+* [Introducción]()
+
 ## Introducción
 
 **Robot imprimible** (printbot) minimalista, diseñado para controlarse con **circuitos digitales** dentro de la **FPGA** de la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). Es un **robot educativo**, para aprender los principios de la electrónica digital y la robótica
