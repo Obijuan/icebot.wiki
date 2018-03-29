@@ -1,5 +1,7 @@
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-0_1-01.jpg)
 
+(*Icebot 0.1*)
+
 ## Repositorio
 
 [Github repo](https://github.com/Obijuan/icebot)
