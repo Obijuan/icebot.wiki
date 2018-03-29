@@ -9,7 +9,7 @@
 ## Contenido
 
 * [Introducción](https://github.com/Obijuan/icebot/wiki#introducci%C3%B3n)
-* []()
+* [Características (v0.1)](#caracter%C3%ADsticas-v01)
 
 ## Introducción
 
