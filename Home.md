@@ -28,7 +28,7 @@
 * Estructura minimalista
 * Diseñado con **FreeCAD 0.17**
 
-
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-0_1-03.gif)
 
 
 
