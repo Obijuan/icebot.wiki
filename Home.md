@@ -58,26 +58,29 @@ En este **diagrama explosionado** se pueden ver todas las piezas que componen la
 
 ## Fotos
 
-| [Album de fotos en Google](https://photos.app.goo.gl/CrI9ArH9fqil034b2)   |           |
+| Album de fotos en Google  |           |
 |------------|----------|
-| [[https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/image/servo-support-1.jpg]]     | [[https://github.com/Obijuan/3D-parts/raw/master/2018-03-26-Servo-SM-4303R-support-inclined/image/servo-support-2.jpg]] |
+| [[]]     | [[]] |
 
+# Autor
 
-## Autor
-[Juan González Gómez](https://github.com/Obijuan) (Obijuan)
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-## Licencia
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
 
-![](https://github.com/Obijuan/3D-parts/raw/master/2016-1015-Penrose-P2-tiles-box/images/attribution-share-alike-creative-commons-license.png)
+# Licencia
 
-Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Créditos y agradecimientos
+
 
 ## Enlaces
-* [Pieza en Youmagine](https://www.youmagine.com/designs/sm-s4303r-servo-inclined-support)
+* Pieza en Youmagine
 * [Freecad](https://www.freecadweb.org/)
 
 ## Noticias
-* **26/Marzo/2018**: Añadida la pieza a esta wiki
+* **xxxxxxx**: Añadida la pieza a esta wiki
 
 
 
