@@ -14,6 +14,7 @@
 * [Introducción](https://github.com/Obijuan/icebot/wiki#introducci%C3%B3n)
 * [Características (v0.1)](#caracter%C3%ADsticas-v01)
 * [Despiece](#despiece)
+* [Piezas y ficheros 3D](#piezas-impresas-y-ficheros-3d)
 
 ## Introducción
 
@@ -49,6 +50,8 @@ En este **diagrama explosionado** se pueden ver todas las piezas que componen la
 | 6    | Junta tórica  | Junta tórica de 3mm de grosor y 50mm de diámetro |
 
 ## Piezas impresas y ficheros 3D
+
+
 
 ## Instrucciones de montaje
 
