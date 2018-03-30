@@ -43,5 +43,5 @@ En este **diagrama explosionado** se pueden ver todas las piezas que componen la
 |------|---------|-------------|
 |  1   | [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) | Placa entrenadora con **FPGA**, donde se crean los circuitos digitales para gobernar al Icebot |
 |  2   |  [Marco](https://github.com/Obijuan/icebot/raw/master/stl/icebot-frame.stl) | **Pieza Imprimible**. Pieza para unir los dos servos. Se coloca una en la parte frontal y la otra para la trasera |
-|  3   |  Servo SpringRC SM-S4303R | Servos de rotación contínua |
+|  3   |  Servo SpringRC SM-S4303R | **Servos** de rotación contínua |
 |  4   |  [Pasador](https://github.com/Obijuan/icebot/raw/master/stl/icebot-pin.stl) | **Pieza imprimible**. Pasadores de fijación de los servos a los marcos. Se introducen por presión
