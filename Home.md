@@ -20,6 +20,7 @@
   * [Paso 0: Comprobar las piezas impresas en 3D](#paso-0-comprobar-las-piezas-impresas-en-3d) 
   * [Paso 1: Acople de un servo al marco trasero](#paso-1-acople-de-un-servo-al-marco-trasero)
   * [Paso 2: Marco trasero](#paso-2-marco-trasero)
+  * [Paso 3: Marco delantero](#paso-3-marco-delantero)
 
 ## Introducción
 
