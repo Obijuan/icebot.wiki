@@ -172,6 +172,8 @@ Y esta este es el **acoplamiento** visto desde **otro ángulo**
 
 Acoplamos el **otro servo** también al **marco trasero**, de la misma forma. Primero colocamos los **dos pasadores**
 
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-2-1.jpg)
+
 (foto)
 
 * **Vídeo** en Youtube:
