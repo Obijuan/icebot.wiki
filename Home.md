@@ -16,6 +16,7 @@
 * [Despiece](#despiece)
 * [Piezas y ficheros 3D](#piezas-impresas-y-ficheros-3d)
 * [Instrucciones de montaje](#instrucciones-de-montaje)
+  * [Material necesario](#material-necesario)
 
 ## Introducción
 
