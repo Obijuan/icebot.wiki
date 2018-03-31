@@ -167,6 +167,15 @@ Y esta este es el **acoplamiento** visto desde **otro ángulo**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/LU2I2v_PYWc/0.jpg)](https://www.youtube.com/watch?v=LU2I2v_PYWc&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J&index=4)
 
+### Paso 2: Marco trasero
+
+Acoplamos el otro servo también al marco trasero, de la misma forma. Primero colocamos 2 pasadores
+
+(foto)
+
+* **Vídeo** en Youtube:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ## Fotos
 
