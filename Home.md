@@ -128,7 +128,7 @@ Lo introducimos con la orientación mostrada en la foto, y luego lo sacamos
 
 * **Vídeo** en Youtube:
 
-(Video)
+[![Click to see the youtube video](http://img.youtube.com/vi/gBxggQllahU/0.jpg)](https://www.youtube.com/watch?v=gBxggQllahU&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J&index=2)
 
 #### Comprobación de las ruedas
 
