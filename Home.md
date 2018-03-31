@@ -50,7 +50,7 @@ En este **diagrama explosionado** se pueden ver todas las piezas que componen la
 |  3   |  Servo SpringRC SM-S4303R | **Servos** de rotación contínua. Son los motores del robot |
 |  4   |  [Pasador](https://github.com/Obijuan/icebot/raw/master/stl/icebot-pin.stl) | **Pieza imprimible**. Pasadores de fijación de los servos a los marcos. Se introducen por presión |
 | 5    |  [Rueda](https://github.com/Obijuan/icebot/raw/master/stl/icebot-wheel.stl) | **Pieza imprimible**. Ruedas del robot. Se acoplan a la corona de 4 brazos del servo por presión |
-| 6    | Junta tórica  | Junta tórica de 3mm de grosor y 50mm de diámetro |
+| 6    | [Junta tórica 50x3](https://www.hidraflex.com/en/o-rings-o-50-o-5999/2394-o-ring-o-50-x-3)  | Junta tórica de 3mm de grosor y 50mm de diámetro |
 
 ## Piezas impresas y ficheros 3D
 
