@@ -122,7 +122,7 @@ También comprobamos que los pasadores entran bien por los **taladros de los ser
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-0-1-3.jpg)
 
-Lo introducimos con la orientación mostrada en la foto
+Lo introducimos con la orientación mostrada en la foto, y luego lo sacamos
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-0-1-4.jpg)
 
