@@ -174,6 +174,10 @@ Acoplamos el **otro servo** también al **marco trasero**, de la misma forma. Pr
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-2-1.jpg)
 
+Colocamos el servo con los pasadores sobre los **taladros del marco**
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-2-2.jpg)
+
 (foto)
 
 * **Vídeo** en Youtube:
