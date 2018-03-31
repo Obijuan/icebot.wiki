@@ -147,6 +147,11 @@ Con hacer una **ligera presión** la rueda entrará en su alojamiento, escuchán
 
 ### Paso 1: Acople de un servo al marco trasero
 
+Una vez comprobadas las piezas, empezamos con el **montaje del robot** en sí. Tomamos un servo y le colocamos **dos pasadores** por los taladros situados en el **lado contrario** a donde está **el cable**
+
+(foto)
+
+
 
 
 ## Fotos
