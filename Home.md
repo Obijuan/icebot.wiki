@@ -149,9 +149,16 @@ Con hacer una **ligera presión** la rueda entrará en su alojamiento, escuchán
 
 Una vez comprobadas las piezas, empezamos con el **montaje del robot** en sí. Tomamos un servo y le colocamos **dos pasadores** por los taladros situados en el **lado contrario** a donde está **el cable**
 
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-1-1.jpg)
+
+Ahora le acoplaremos uno de los marcos. Es muy importante que la **flecha** que tiene el marco en uno de sus lados esté orientada **igual** que en la foto
+
 (foto)
 
 
+* **Vídeo** en Youtube:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 
 ## Fotos
