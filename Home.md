@@ -69,7 +69,10 @@ Las piezas se han diseñado con **FreeCAD 0.17**. Los **ficheros fuentes**, y en
 | [icebot-wheel.fcstd](https://github.com/Obijuan/icebot/raw/master/icebot-wheel.fcstd) |  Ruedas. **Fichero fuente** en FreeCAD 0.17 |
 | [icebot-wheel.step](https://github.com/Obijuan/icebot/raw/master/step/icebot-wheel.step) | Ruedas. **Fichero STEP** |
 | [icebot-wheel.stl](https://github.com/Obijuan/icebot/raw/master/stl/icebot-wheel.stl) | Ruedas. **Fichero STL**, para imprimir|
+| [icebot-frame.step](https://github.com/Obijuan/icebot/raw/master/step/icebot-frame.step) | Marco. **Fichero STEP** |
 | [icebot-frame.stl](https://github.com/Obijuan/icebot/raw/master/stl/icebot-frame.stl)  | Marco. **Fichero STL**, para imprimir | 
+| [icebot-servo-pin.step](https://github.com/Obijuan/icebot/raw/master/step/icebot-servo-pin.step) | Pasador. **Fichero STEP** |
+| [icebot-pin.stl](https://github.com/Obijuan/icebot/raw/master/stl/icebot-pin.stl) | Pasador. **Fichero STL**, para imprimir |
 
 
 ## Instrucciones de montaje
