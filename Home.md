@@ -108,6 +108,10 @@ Antes de empezar el montaje **comprobaremos que las piezas impresas son correcta
 
 Comprobar que los pasadores **entran correctamente por los taladros del marco**. La primera vez puede que estén un poco duros, pero las siguientes entrarán mejor
 
+* **Vídeo** en youtube:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/IEqwJeE6vxI/0.jpg)](https://www.youtube.com/watch?v=IEqwJeE6vxI&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J)
+
 
 #### Comprobación de las ruedas
 
