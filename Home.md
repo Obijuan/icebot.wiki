@@ -61,7 +61,11 @@ El Icebot 0.1 está formado por **3 piezas impresas** diferentes, resumidas en e
  
 Las piezas se han diseñado con **FreeCAD 0.17**. Los **ficheros fuentes**, y en otros formatos se resumen en esta tabla
 
-
+| Fichero | Descripción |
+|---------|-------------|
+| [](https://github.com/Obijuan/icebot/raw/master/icebot.fcstd)    |  **Fichero Fuente**. Piezas, ensamblaje y diagrama explosionado en FreeCAD 0.17 |
+| [](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/pieza-rueda.jpg) | **Fichero fuente**. Ruedas, en FreeCAD 0.17 |
+| [](https://github.com/Obijuan/icebot/raw/master/stl/icebot-frame.stl)  | **Fichero STL**. Marco | 
 
 
 ## Instrucciones de montaje
