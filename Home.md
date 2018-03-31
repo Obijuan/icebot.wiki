@@ -51,11 +51,11 @@ En este **diagrama explosionado** se pueden ver todas las piezas que componen la
 
 ## Piezas impresas y ficheros 3D
 
-El Icebot 0.1 está formado por **3 piezas impresas** diferentes, resumidas en esta tabla
+El Icebot 0.1 está formado por **3 piezas impresas** diferentes, resumidas en esta tabla. Se han impreso en **PLA**, usando Cura 2.7, con una **altura de capa** de **0.2mm**, en una Prusa Hephestos 2
 
 | Pieza  | Fichero STL  |  Cantidad | Tiempo impresión | Descripción |
 |--------|--------------|-----------|------------------|-------------|
-|        |              |           |                  | Marco.      |
+|  ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/pieza-marco.jpg)      |  [icebot-frame.stl](https://github.com/Obijuan/icebot/raw/master/stl/icebot-frame.stl)   |   2  |                  | Marco. Pieza de unión de los dos servos. Una para la parte delantera y otra para la trasera     |
  
 
 ## Instrucciones de montaje
