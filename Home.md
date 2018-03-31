@@ -99,7 +99,15 @@ Todo el **material necesario** para montar el icebot 0.1 se muestra en esta foto
 * 8 pasadores impresos en 3D
 
 
-### Paso 1
+### Paso 0: Comprobar las piezas impresas en 3D
+
+Antes de empezar el montaje **comprobaremos que las piezas impresas son correctas** y que funcionan bien
+
+#### Comprobación de los pasadores
+
+
+
+#### Comprobación de las ruedas
 
 ## Fotos
 
