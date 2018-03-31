@@ -153,7 +153,7 @@ Una vez comprobadas las piezas, empezamos con el **montaje del robot** en sí. T
 
 Ahora le acoplaremos uno de los marcos. Es muy importante que la **flecha** que tiene el marco en uno de sus lados esté orientada **igual** que en la foto
 
-(foto)
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-1-2.jpg)
 
 
 * **Vídeo** en Youtube:
