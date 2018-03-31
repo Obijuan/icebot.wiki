@@ -51,11 +51,11 @@ En este **diagrama explosionado** se pueden ver todas las piezas que componen la
 
 ## Piezas impresas y ficheros 3D
 
-El Icebot 0.1 está formado por 3 piezas impresas diferentes, resumidas en esta tabla
+El Icebot 0.1 está formado por **3 piezas impresas** diferentes, resumidas en esta tabla
 
-| Pieza  | Fichero STL  |  Cantidad | Descripción |
-|--------|--------------|-----------|-------------|
-|        |              |           | Marco.             |
+| Pieza  | Fichero STL  |  Cantidad | Tiempo impresión | Descripción |
+|--------|--------------|-----------|------------------|-------------|
+|        |              |           |                  | Marco.      |
  
 
 ## Instrucciones de montaje
