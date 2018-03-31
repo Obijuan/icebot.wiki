@@ -190,6 +190,8 @@ Y así es como queda visto desde **arriba**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/TGS_JJocYY8/0.jpg)](https://www.youtube.com/watch?v=TGS_JJocYY8&index=5&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J)
 
+### Paso 3: Marco delantero
+
 ## Fotos
 
 | Album de fotos en Google  |           |
