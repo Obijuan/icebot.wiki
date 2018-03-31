@@ -170,7 +170,7 @@ Y esta este es el **acoplamiento** visto desde **otro ángulo**
 
 ### Paso 2: Marco trasero
 
-Acoplamos el otro servo también al marco trasero, de la misma forma. Primero colocamos 2 pasadores
+Acoplamos el **otro servo** también al **marco trasero**, de la misma forma. Primero colocamos los **dos pasadores**
 
 (foto)
 
