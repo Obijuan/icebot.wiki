@@ -59,6 +59,10 @@ El Icebot 0.1 está formado por **3 piezas impresas** diferentes, resumidas en e
 | ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/pieza-pasador.jpg) | [icebot-pin.stl](https://github.com/Obijuan/icebot/raw/master/stl/icebot-pin.stl) | 8  | 2 min / pieza | **Pasador**. Piezas de unión entre el marco y los servos |
 | ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/pieza-rueda.jpg) | [icebot-wheel.stl](https://github.com/Obijuan/icebot/raw/master/stl/icebot-wheel.stl) | 2 | 32 min/pieza | **Rueda**. Las ruedas del robot |
  
+Las piezas se han diseñado con **FreeCAD 0.17**. Los **ficheros fuentes**, y en otros formatos se resumen en esta tabla
+
+
+
 
 ## Instrucciones de montaje
 
