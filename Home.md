@@ -120,7 +120,8 @@ Simplemente hay que colocar el **pasador sobre el taladro** y ejercer un poco de
 
 También comprobamos que los pasadores entran bien por los **taladros de los servos**
 
-(Foto)
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-0-1-3.jpg)
+
 
 (Foto)
 
