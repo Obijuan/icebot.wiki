@@ -182,7 +182,9 @@ Ejerciendo **presión sobre la base de los pasadores**, el servo queda fijado al
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-2-3.jpg)
 
-(foto)
+Y así es como queda visto desde **arriba**
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-2-4.jpg)
 
 * **Vídeo** en Youtube:
 
