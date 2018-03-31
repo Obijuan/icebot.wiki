@@ -56,6 +56,7 @@ El Icebot 0.1 está formado por **3 piezas impresas** diferentes, resumidas en e
 | Pieza  | Fichero STL  |  Cantidad | Tiempo impresión | Descripción |
 |--------|--------------|-----------|------------------|-------------|
 |  ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/pieza-marco.jpg)      |  [icebot-frame.stl](https://github.com/Obijuan/icebot/raw/master/stl/icebot-frame.stl)   |  2   |    23 min              | **Marco**. Pieza de unión de los dos servos. Una para la parte delantera y otra para la trasera     |
+| ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/pieza-pasador.jpg) | [icebot-pin.stl](https://github.com/Obijuan/icebot/raw/master/stl/icebot-pin.stl) | 8  | **Pasador**. Piezas de unión entre el marco y los servos
  
 
 ## Instrucciones de montaje
