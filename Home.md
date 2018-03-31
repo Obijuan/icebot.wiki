@@ -65,6 +65,7 @@ Las piezas se han diseñado con **FreeCAD 0.17**. Los **ficheros fuentes**, y en
 |---------|-------------|
 | [icebot.fcstd](https://github.com/Obijuan/icebot/raw/master/icebot.fcstd)    |  Piezas, ensamblaje y diagrama explosionado. **Fichero Fuente**, en FreeCAD 0.17 |
 | [icebot-wheel.fcstd](https://github.com/Obijuan/icebot/raw/master/icebot-wheel.fcstd) |  Ruedas. **Fichero fuente** en FreeCAD 0.17 |
+| [icebot-wheel.stl](https://github.com/Obijuan/icebot/raw/master/stl/icebot-wheel.stl) | Ruedas. **Fichero STL**, para imprimir|
 | [icebot-frame.stl](https://github.com/Obijuan/icebot/raw/master/stl/icebot-frame.stl)  | Marco. **Fichero STL**, para imprimir | 
 
 
