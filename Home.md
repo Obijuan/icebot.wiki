@@ -112,7 +112,7 @@ Comprobar que los pasadores **entran correctamente por los taladros del marco**.
 
 Simplemente hay que colocar el **pasador sobre el taladro** y ejercer un poco de **presión** sobre la base hasta que entre
 
-(FOTO)
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-0-1-2.jpg)
 
 * **Vídeo** en youtube:
 
