@@ -155,6 +155,13 @@ Ahora le acoplaremos uno de los marcos. Es muy importante que la **flecha** que 
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-1-2.jpg)
 
+Ejerciendo presión sobre el marco, **introducimos los pasadores** por los taladros del marco. Quedará acoplaco como se muestra en la foto
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-1-3.jpg)
+
+Y esta este es el **acoplamiento** visto desde **otro ángulo**
+
+(foto)
 
 * **Vídeo** en Youtube:
 
