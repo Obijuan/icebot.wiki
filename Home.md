@@ -144,6 +144,9 @@ Con hacer una **ligera presión** la rueda entrará en su alojamiento, escuchán
 
 [![Click to see the youtube video](http://img.youtube.com/vi/jwiJc1WSG0s/0.jpg)](https://www.youtube.com/watch?v=jwiJc1WSG0s&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J&index=3)
 
+### Paso 1: Acople de un servo al marco trasero
+
+
 
 ## Fotos
 
