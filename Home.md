@@ -134,7 +134,9 @@ Lo introducimos con la orientación mostrada en la foto, y luego lo sacamos
 
 Comprobamos que las **ruedas encajan bien en las coronas de 4 brazos** de los servos. La primera vez conviene acoplarlas **despacio**, para que las **pestañas** no se rompan al doblarse. Las siguientes veces el proceso es más sencillo
 
-(Foto)
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-0-2.jpg)
+
+Con hacer una **ligera presión** la rueda entrará en su alojamiento, escuchándose un **clac**
 
 (foto)
 
