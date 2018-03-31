@@ -188,7 +188,7 @@ Y así es como queda visto desde **arriba**
 
 * **Vídeo** en Youtube:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/TGS_JJocYY8/0.jpg)](https://www.youtube.com/watch?v=TGS_JJocYY8&index=5&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J)
 
 ## Fotos
 
