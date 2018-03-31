@@ -87,6 +87,8 @@ Todo el **material necesario** para montar el icebot 0.1 se muestra en esta foto
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-materials.jpg)
 
+* Dos servos de rotación continua SM-S4303R
+
 ### Paso 1
 
 ## Fotos
