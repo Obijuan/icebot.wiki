@@ -17,6 +17,7 @@
 * [Piezas y ficheros 3D](#piezas-impresas-y-ficheros-3d)
 * [Instrucciones de montaje](#instrucciones-de-montaje)
   * [Material necesario](#material-necesario)
+  * [Paso 0: Comprobar las piezas impresas en 3D](#paso-0-comprobar-las-piezas-impresas-en-3d) 
 
 ## Introducción
 
