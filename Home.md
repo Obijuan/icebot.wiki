@@ -132,6 +132,16 @@ Lo introducimos con la orientación mostrada en la foto, y luego lo sacamos
 
 #### Comprobación de las ruedas
 
+Comprobamos que las **ruedas encajan bien en las coronas de 4 brazos** de los servos. La primera vez conviene acoplarlas **despacio**, para que las **pestañas** no se rompan al doblarse. Las siguientes veces el proceso es más sencillo
+
+(Foto)
+
+(foto)
+
+(Video)
+
+https://www.youtube.com/watch?v=jwiJc1WSG0s&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J&index=3
+
 ## Fotos
 
 | Album de fotos en Google  |           |
