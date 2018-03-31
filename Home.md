@@ -93,6 +93,7 @@ Todo el **material necesario** para montar el icebot 0.1 se muestra en esta foto
 * Una pila de 9 voltios
 * [Cable para pila de 9 voltios](http://tienda.bricogeek.com/cables/650-cable-para-pila-de-9v.html)
 * [Adaptador DC Barrel jack](http://tienda.bricogeek.com/conectores/358-adaptador-dc-barrel-jack-9v.html)
+* Dos gomas elásticas
 * Dos ruedas impresas en 3D
 * Dos marcos impresos en 3D
 * 8 pasadores impresos en 3D
