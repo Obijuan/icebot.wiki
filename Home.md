@@ -178,6 +178,10 @@ Colocamos el servo con los pasadores sobre los **taladros del marco**
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-2-2.jpg)
 
+Ejerciendo **presión sobre la base de los pasadores**, el servo queda fijado al marco
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-2-3.jpg)
+
 (foto)
 
 * **Vídeo** en Youtube:
