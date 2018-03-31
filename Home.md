@@ -82,6 +82,10 @@ Descripción detallada del **proceso de montaje** del Icebot. Lo primero es cons
 
 ### Material necesario
 
+Todo el **material necesario** para montar el icebot 0.1 se muestra en esta foto:
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-materials.jpg)
+
 ### Paso 1
 
 ## Fotos
