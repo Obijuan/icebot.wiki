@@ -161,7 +161,7 @@ Ejerciendo presión sobre el marco, **introducimos los pasadores** por los talad
 
 Y esta este es el **acoplamiento** visto desde **otro ángulo**
 
-(foto)
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-1-4.jpg)
 
 * **Vídeo** en Youtube:
 
