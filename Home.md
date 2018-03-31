@@ -118,6 +118,13 @@ Simplemente hay que colocar el **pasador sobre el taladro** y ejercer un poco de
 
 [![Click to see the youtube video](http://img.youtube.com/vi/IEqwJeE6vxI/0.jpg)](https://www.youtube.com/watch?v=IEqwJeE6vxI&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J)
 
+También comprobamos que los pasadores entran bien por los **taladros de los servos**
+
+(Foto)
+
+(Foto)
+
+(Video)
 
 #### Comprobación de las ruedas
 
