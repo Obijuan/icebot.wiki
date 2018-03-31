@@ -193,6 +193,29 @@ Y así es como queda visto desde **arriba**
 
 ### Paso 3: Marco delantero
 
+(TODO)
+
+### Paso 4: Colocar la Icezum Alhambra
+
+(TODO)
+
+### Paso 5: Colocar pila
+
+(TODO)
+
+### Paso 6: Conectar servos
+
+(TODO)
+
+### Paso 7: Colocar las ruedas
+
+(TODO)
+
+
+## Probando el icebot v0.1
+
+(TODO)
+
 ## Fotos
 
 | Album de fotos en Google  |           |
