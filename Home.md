@@ -15,6 +15,7 @@
 * [Características (v0.1)](#caracter%C3%ADsticas-v01)
 * [Despiece](#despiece)
 * [Piezas y ficheros 3D](#piezas-impresas-y-ficheros-3d)
+* [Instrucciones de montaje](#instrucciones-de-montaje)
 
 ## Introducción
 
