@@ -87,7 +87,15 @@ Todo el **material necesario** para montar el icebot 0.1 se muestra en esta foto
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-materials.jpg)
 
-* Dos servos de rotación continua SM-S4303R
+* Dos servos de rotación continua [SM-S4303R](http://tienda.bricogeek.com/motores/118-servomotor-de-rotacion-continua-sm-s4303r.html)
+* Una placa con FPGA [Icezum Alhambra](https://alhambrabits.com/alhambra/)
+* Dos juntas tóricas de 50mm de diámetro y 3mm de grosor
+* Una pila de 9 voltios
+* 
+* Dos ruedas impresas en 3D
+* Dos marcos impresos en 3D
+* 8 pasadores impresos en 3D
+
 
 ### Paso 1
 
