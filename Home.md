@@ -78,6 +78,8 @@ Las piezas se han diseñado con **FreeCAD 0.17**. Los **ficheros fuentes**, y en
 
 ## Instrucciones de montaje
 
+Descripción detallada del **proceso de montaje** del Icebot. Lo primero es conseguir / imprimir todo el material necesario. Las piezas impresas las **probaremos** antes, para asegurarnos que están impresas correctamente
+
 ### Material necesario
 
 ### Paso 1
