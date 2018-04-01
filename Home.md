@@ -193,7 +193,9 @@ Y así es como queda visto desde **arriba**
 
 ### Paso 3: Marco delantero
 
-(TODO)
+Insertamos los **4 pasadores** que quedan por los taladros de los servos del lado de los **cables**
+
+(foto)
 
 ### Paso 4: Colocar la Icezum Alhambra
 
