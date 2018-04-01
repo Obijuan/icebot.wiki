@@ -242,7 +242,11 @@ Esta es la **vista inferior**:
 
 y esta la **trasera**:
 
-![]()
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-4-5.jpg)
+
+* **Vídeo** en Youtube:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ### Paso 5: Colocar pila
 
