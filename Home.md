@@ -219,7 +219,7 @@ Y esta es el robot visto desde **arriba**. Las **flechas** de los marcos apuntan
 
 * **Vídeo** en Youtube:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/xpYpZiW6w0Y/0.jpg)](https://www.youtube.com/watch?v=xpYpZiW6w0Y&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J&index=6)
 
 ### Paso 4: Colocar la Icezum Alhambra
 
