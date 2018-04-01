@@ -232,7 +232,7 @@ Primero **ponemos** la placa encima de los servos, apoyada en los marcos, con la
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-4-2.jpg)
 
-Y luego la amarramos a los servos mediante las dos gomas elásticas. Una delante y otra detrás
+Y luego la **amarramos** a los servos mediante las **dos gomas elásticas**. Una delante y otra detrás
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-4-3.jpg)
 
