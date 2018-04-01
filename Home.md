@@ -215,7 +215,7 @@ Así es como queda **visto por detrás**. Los cables de los servos pasan a trav�
 
 Y esta es el robot visto desde **arriba**. Las **flechas** de los marcos apuntan hacia **fuera del robot**
 
-(foto)
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-3-6.jpg)
 
 * **Vídeo** en Youtube:
 
