@@ -255,6 +255,10 @@ Para alimentar el robot usamos una **pila de 9v**, un **cable de conexión** y u
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-5-1.jpg)
 
+Primero **conectamos** el cable a la pila y a la clema-jack
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-5-2.jpg)
+
 (TODO)
 
 * **Vídeo** en Youtube:
