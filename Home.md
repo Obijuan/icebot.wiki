@@ -209,6 +209,18 @@ Y se pasan por **dentro del marco trasero**. Esta es la vista inferior (observar
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-3-4.jpg)
 
+Así es como queda **visto por detrás**. Los cables de los servos pasan a través del **marco trasero**:
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-3-5.jpg)
+
+Y esta es el robot visto desde **arriba**. Las **flechas** de los marcos apuntan hacia **fuera del robot**
+
+(foto)
+
+* **Vídeo** en Youtube:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 ### Paso 4: Colocar la Icezum Alhambra
 
 (TODO)
