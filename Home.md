@@ -236,7 +236,13 @@ Y luego la **amarramos** a los servos mediante las **dos gomas elásticas**. Una
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-4-3.jpg)
 
-(TODO)
+Esta es la **vista inferior**:
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-4-4.jpg)
+
+y esta la **trasera**:
+
+![]()
 
 ### Paso 5: Colocar pila
 
