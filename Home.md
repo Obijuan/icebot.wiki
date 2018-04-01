@@ -263,7 +263,9 @@ Primero **conectamos** el cable a la pila y a la clema-jack
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-5-3.jpg)
 
-(TODO)
+Finalmente colocamos el sobrante del **cable de la pila** bajo una de las gomas, para que quede más recogido
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-5-4.jpg)
 
 * **Vídeo** en Youtube:
 
