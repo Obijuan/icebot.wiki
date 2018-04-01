@@ -251,12 +251,15 @@ y esta la **trasera**:
 
 ### Paso 5: Colocar la pila
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=L0f8J403CUc&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J&index=8)
+* **Vídeo** en Youtube:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/L0f8J403CUc/0.jpg)](https://www.youtube.com/watch?v=L0f8J403CUc&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J&index=8)
 
 (TODO)
 
 ### Paso 6: Conectar servos
 
+* **Vídeo** en Youtube:
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
@@ -266,6 +269,8 @@ y esta la **trasera**:
 
 ### Paso 7: Colocar las ruedas
 
+* **Vídeo** en Youtube:
+
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 
@@ -273,6 +278,8 @@ y esta la **trasera**:
 
 
 ## Probando el icebot v0.1
+
+* **Vídeo** en Youtube:
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
