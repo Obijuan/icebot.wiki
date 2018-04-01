@@ -23,6 +23,7 @@
   * [Paso 3: Marco delantero](#paso-3-marco-delantero)
   * [Paso 4: Colocar la Icezum Alhambra](#paso-4-colocar-la-icezum-alhambra)
   * [Paso 5: Colocar la pila](#paso-5-colocar-la-pila)
+  * [Paso 6: Conectar los servos](#paso-6-conectar-los-servos)
 
 ## Introducción
 
