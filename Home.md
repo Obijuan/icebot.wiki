@@ -228,6 +228,10 @@ Colocaremos la **icezum alhambra** usando **dos gomas elásticas**. Lo sé, es c
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-4-1.jpg)
 
+Primero **ponemos** la placa encima de los servos, apoyada en los marcos, con la orientación mostrada en la foto
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-4-2.jpg)
+
 (TODO)
 
 ### Paso 5: Colocar pila
