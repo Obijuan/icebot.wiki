@@ -197,9 +197,9 @@ Insertamos los **4 pasadores** que quedan por los taladros de los servos del lad
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-3-1.jpg)
 
-**Colocamos el marco** y ejercemos **presión** sobre los pasadores para acoplarlo. **¡Importante!** Colocar la **flecha** del marcho mirando hacia fuera, como se indica en la foto
+**Colocamos el marco** y ejercemos **presión** sobre los pasadores para acoplarlo. **¡Importante!** Colocar la **flecha** del marco mirando hacia fuera, como se indica en la foto
 
-(foto)
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-3-2.png)
 
 ### Paso 4: Colocar la Icezum Alhambra
 
