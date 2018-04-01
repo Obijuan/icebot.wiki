@@ -248,7 +248,7 @@ y esta la **trasera**:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/V3sBroC4hSI/0.jpg)](https://www.youtube.com/watch?v=V3sBroC4hSI&index=7&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J)
 
-### Paso 5: Colocar pila
+### Paso 5: Colocar la pila
 
 (TODO)
 
