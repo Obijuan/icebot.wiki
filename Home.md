@@ -223,6 +223,10 @@ Y esta es el robot visto desde **arriba**. Las **flechas** de los marcos apuntan
 
 ### Paso 4: Colocar la Icezum Alhambra
 
+Colocaremos la **icezum alhambra** usando **dos gomas elásticas**. Lo sé, es cutre, pero funciona. Esto lo mejoraremos en la versión 0.2 del icebot :-)
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-4-1.jpg)
+
 (TODO)
 
 ### Paso 5: Colocar pila
