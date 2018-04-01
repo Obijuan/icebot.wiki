@@ -257,7 +257,7 @@ y esta la **trasera**:
 
 (TODO)
 
-### Paso 6: Conectar servos
+### Paso 6: Conectar los servos
 
 * **Vídeo** en Youtube:
 
