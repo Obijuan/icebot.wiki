@@ -21,6 +21,7 @@
   * [Paso 1: Acople de un servo al marco trasero](#paso-1-acople-de-un-servo-al-marco-trasero)
   * [Paso 2: Marco trasero](#paso-2-marco-trasero)
   * [Paso 3: Marco delantero](#paso-3-marco-delantero)
+  * [Paso 4: Colocar la Icezum Alhambra](#paso-4-colocar-la-icezum-alhambra)
 
 ## Introducción
 
