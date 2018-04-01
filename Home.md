@@ -201,9 +201,13 @@ Insertamos los **4 pasadores** que quedan por los taladros de los servos del lad
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-3-2.png)
 
-Esta es la **vista frontal**. Los cables están doblado y pasan por debajo de los servos
+Esta es la **vista frontal**. Los cables están doblado y pasan por **debajo de los servos**
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-3-3.jpg)
+
+Y se pasan por **dentro del marco trasero**. Esta es la vista inferior (observar que no hay flechas en esta parte)
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-3-4.jpg)
 
 ### Paso 4: Colocar la Icezum Alhambra
 
