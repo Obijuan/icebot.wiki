@@ -251,6 +251,10 @@ y esta la **trasera**:
 
 ### Paso 5: Colocar la pila
 
+Para alimentar el robot usamos una **pila de 9v**, un **cable de conexión** y un **jack con una clema**
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-5-1.jpg)
+
 (TODO)
 
 * **Vídeo** en Youtube:
