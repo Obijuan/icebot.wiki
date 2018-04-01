@@ -259,6 +259,10 @@ Primero **conectamos** el cable a la pila y a la clema-jack
 
 ![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-5-2.jpg)
 
+**Conectamos** la pila a la icezum Alhambra. La situamos en la **parte trasera** y pasamos los dos **cables de los servos** alrededor de ella, y los llevamos a la zona delantera por **debajo de las gomas**
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-5-3.jpg)
+
 (TODO)
 
 * **Vídeo** en Youtube:
