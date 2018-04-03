@@ -29,6 +29,7 @@
 * [Fotos](#fotos)
 * [Autor](#autor)
 * [Licencia](#licencia)
+* [Enlaces](#enlaces)
 
 ## Introducción
 
