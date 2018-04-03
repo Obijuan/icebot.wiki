@@ -28,6 +28,7 @@
 * [Probando el icebot v0.1](#probando-el-icebot-v01)
 * [Fotos](#fotos)
 * [Autor](#autor)
+* [Licencia](#licencia)
 
 ## Introducción
 
