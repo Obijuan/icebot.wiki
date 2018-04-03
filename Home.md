@@ -26,6 +26,7 @@
   * [Paso 6: Conectar los servos](#paso-6-conectar-los-servos)
   * [Paso 7: Colocar las ruedas](#paso-7-colocar-las-ruedas)
 * [Probando el icebot v0.1](#probando-el-icebot-v01)
+* [Fotos](#fotos)
 
 ## Introducción
 
