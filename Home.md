@@ -272,17 +272,15 @@ Finalmente colocamos el sobrante del **cable de la pila** bajo una de las gomas,
 
 [![Click to see the youtube video](http://img.youtube.com/vi/L0f8J403CUc/0.jpg)](https://www.youtube.com/watch?v=L0f8J403CUc&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J&index=8)
 
-
-
 ### Paso 6: Conectar los servos
+
+Los servos se pueden conectar a cualquier de las salidas de la Icezum Alhambra, sin embargo, nosotros los conectaremos como se indica en esta foto: el **servo derecho** en la salida **D0** y el servo **izquierdo** en **D1**
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-paso-6-2.png)
 
 * **Vídeo** en Youtube:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/8aqY2eVpmkE/0.jpg)](https://www.youtube.com/watch?v=8aqY2eVpmkE&index=9&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J)
-
-(TODO)
-
-
 
 ### Paso 7: Colocar las ruedas
 
