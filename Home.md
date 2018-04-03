@@ -291,14 +291,17 @@ El último paso es colocar las **juntas tóricas** en las **ruedas**, y éstas a
 
 [![Click to see the youtube video](http://img.youtube.com/vi/KSHqHx1UNz0/0.jpg)](https://www.youtube.com/watch?v=KSHqHx1UNz0&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J&index=10)
 
-
 ## Probando el icebot v0.1
+
+Probaremos el icebot con un **circuito muy sencillo**, que simplemente hace que el robot se mueva hacia adelante al apretar un **pulsador externo** conectado a la entrada **D13**. Este es el circuito en **icestudio**:
+
+![](https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-test-1.png)
+
+El fichero se puede descargar de aquí: [Test-1-icebot-pulsador.ice](https://github.com/Obijuan/icebot/raw/master/test/Test-1-icebot-pulsador.ice)
 
 * **Vídeo** en Youtube:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/uJcKi5wiNTg/0.jpg)](https://www.youtube.com/watch?v=uJcKi5wiNTg&list=PLmnz0JqIMEzU9frUClvr_U9aBCRXjrf8J&index=11)
-
-(TODO)
 
 ## Fotos
 
