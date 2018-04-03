@@ -312,9 +312,9 @@ El fichero se puede descargar de aquí: [Test-1-icebot-pulsador.ice](https://git
 | [Album de fotos en Google](https://photos.app.goo.gl/CInDYe7F4frfayl53)  |           |
 |------------|----------|
 | [[https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-foto-1.jpg]]     | [[https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-foto-2.jpg]] |
-| [[]]     | [[]] |
-| [[]]     | [[]] |
-| [[]]     | [[]] |
+| [[https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-foto-3.jpg]]     | [[https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-foto-4.jpg]] |
+| [[https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-foto-5.jpg]]     | [[https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-foto-6.jpg]] |
+| [[https://github.com/Obijuan/icebot/raw/master/wiki/icebot-v0.1/icebot-foto-7.jpg]]     |  |
 
 # Autor
 
