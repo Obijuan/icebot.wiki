@@ -45,6 +45,8 @@
 
 * Sólo tiene **tres piezas diferentes**, imprimibles en 3D: **Marco** (Azul), para unir los servos, **pasadores** (Amarillo) para amarrar el marco a los servos y las **ruedas** (Naranjas) que se acoplan a la corona de 4 brazos del servo por **presión**
 
+* La **versión 0.1** de icebot se ha diseñado expresamente para ser muy simple. Hay un **gran margen de mejora** para que los estudiantes y la comunidad puedan **evolucionarlo**
+
 ## Despiece
 
 En este **diagrama explosionado** se pueden ver todas las piezas que componen la **versión 0.1** del icebot
