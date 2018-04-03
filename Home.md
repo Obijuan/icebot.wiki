@@ -338,8 +338,7 @@ El fichero se puede descargar de aquí: [Test-1-icebot-pulsador.ice](https://git
 * [Freecad](https://www.freecadweb.org/)
 
 ## Noticias
-* **xxxxxxx**: Añadida la pieza a esta wiki
-
+* **2018-Abril-03**: Publicada la documentación del Icesbot v0.1
 
 
 
