@@ -337,7 +337,7 @@ El fichero se puede descargar de aquí: [Test-1-icebot-pulsador.ice](https://git
 * El Icebot v0.1 es un diseño derivado del [Miniskybot 0.1](http://www.iearobotics.com/wiki/index.php?title=Mini-Skybot:_Ch%C3%A1sis)
 
 ## Enlaces
-* Pieza en Youmagine
+* [Icebot v0.1 en Youmagine](https://www.youmagine.com/designs/icebot-v0-1)
 * [Freecad](https://www.freecadweb.org/)
 
 ## Noticias
